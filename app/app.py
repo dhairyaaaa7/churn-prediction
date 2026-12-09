@@ -1,9 +1,11 @@
 import streamlit as st
 import pandas as pd
 import joblib
+from pathlib import Path
 
-model = joblib.load("churn_model.pkl")
-columns = joblib.load("columns.pkl")
+BASE = Path(__file__).parent
+model = joblib.load(BASE / "churn_model.pkl")
+columns = joblib.load(BASE / "columns.pkl")
 
 st.title("Customer Churn Predictor")
 st.write("Enter customer details to estimate the chance they will leave.")
