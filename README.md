@@ -2,7 +2,7 @@
 
 Predicts which telecom customers are likely to leave, so a retention team can contact them early.
 
-**Live app:** https://churn-prediction-33ytjpbzcwl82ih2xvcjfz.streamlit.app/
+**Live app:** [Open the Churn Predictor]https://churn-prediction-33ytjpbzcwl82ih2xvcjfz.streamlit.app/
 
 ## Business problem
 About 26.5% of customers churn, and they pay more than average, so churn
